@@ -1,13 +1,347 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FRUGALL</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FRUGALL – Agroecology Living Labs</title>
+
+<style>
+:root {
+  --green: #244b3c;
+  --dark: #18382e;
+  --sage: #dce5d8;
+  --cream: #f7f5ee;
+  --earth: #b7a487;
+  --text: #303b34;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--cream);
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--green);
+  color: white;
+  padding: 14px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: white;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+nav a:hover { color: #d4dfc9; }
+
+section {
+  padding: 85px 10%;
+  scroll-margin-top: 75px;
+}
+
+h1, h2, h3 { font-weight: 500; }
+
+h2 {
+  color: var(--green);
+  font-size: 34px;
+  margin-top: 0;
+}
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(20,48,37,.85), rgba(20,48,37,.15)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85")
+    center/cover;
+}
+
+.hero-content {
+  max-width: 700px;
+  padding: 65px 10%;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 620px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--earth);
+}
+
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.hero .button {
+  background: white;
+  color: var(--green);
+}
+
+.light { background: white; }
+.sage { background: var(--sage); }
+.cream { background: var(--cream); }
+
+.content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.intro {
+  font-size: 20px;
+  max-width: 850px;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  padding: 28px;
+  background: white;
+  border-bottom: 3px solid var(--earth);
+}
+
+.card h3 { color: var(--green); }
+
+.image-band {
+  min-height: 310px;
+  background:
+    linear-gradient(rgba(24,56,46,.2), rgba(24,56,46,.2)),
+    url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+footer {
+  padding: 45px 10%;
+  background: var(--dark);
+  color: white;
+}
+
+footer a { color: white; }
+
+@media(max-width: 700px) {
+  header { padding: 15px 5%; }
+  nav { gap: 12px; }
+  nav a { font-size: 12px; }
+  section { padding: 60px 7%; }
+  .hero { min-height: 480px; }
+}
+</style>
 </head>
+
 <body>
-  <h1>FRUGALL</h1>
+
+<header>
+  <a href="#home" class="logo">FRUGALL</a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#living-labs">Living Labs</a>
+    <a href="#activities">Activities</a>
+    <a href="#news">News</a>
+    <a href="#resources">Resources</a>
+    <a href="#partners">Partners</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">European Agroecology Living Labs</div>
+    <h1>FRUGALL</h1>
+    <p>
+      Fertilizing Rural-Urban Grids through Agroecology
+      Living Labs to enhance sustainable food system transitions.
+    </p>
+    <a class="button" href="#about">Discover the project</a>
+  </div>
+</section>
+
+<section class="light" id="about">
+  <div class="content">
+    <div class="eyebrow">The project</div>
+    <h2>About FRUGALL</h2>
+    <p class="intro">
+      How can rural and urban areas work together to create
+      more sustainable and resilient food systems?
+    </p>
+    <p>
+      FRUGALL brings together science, practice and regional
+      initiatives to explore and strengthen agroecological
+      approaches to food system transformation.
+    </p>
+    <p>
+      Through Agroecology Living Labs, partners in different
+      European regions develop, test and share innovative
+      approaches grounded in local contexts and experiences.
+    </p>
+  </div>
+</section>
+
+<div class="image-band"></div>
+
+<section class="sage" id="living-labs">
+  <div class="content">
+    <div class="eyebrow">Working together across regions</div>
+    <h2>Living Labs</h2>
+    <p class="intro">
+      Regional spaces for collaboration, learning and
+      agroecological innovation.
+    </p>
+    <div class="columns">
+      <div class="card">
+        <h3>Münster, Germany</h3>
+        <p>Connecting rural and urban food system initiatives and strengthening regional cooperation.</p>
+      </div>
+      <div class="card">
+        <h3>France</h3>
+        <p>Exploring regional agroecological approaches and fostering collaboration between local actors.</p>
+      </div>
+      <div class="card">
+        <h3>Seville, Spain</h3>
+        <p>Developing place-based approaches to sustainable food system transitions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="activities">
+  <div class="content">
+    <div class="eyebrow">From knowledge to practice</div>
+    <h2>Activities</h2>
+    <p class="intro">
+      Bringing people together, exploring regional food
+      systems and developing new approaches.
+    </p>
+    <div class="columns">
+      <div class="card">
+        <h3>Mapping</h3>
+        <p>Making regional food systems, relationships and initiatives visible.</p>
+      </div>
+      <div class="card">
+        <h3>Co-creation</h3>
+        <p>Bringing different perspectives and experiences into a shared learning process.</p>
+      </div>
+      <div class="card">
+        <h3>Innovation</h3>
+        <p>Developing and exploring agroecological practices and solutions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sage" id="news">
+  <div class="content">
+    <div class="eyebrow">What's happening</div>
+    <h2>News & Updates</h2>
+    <p class="intro">
+      Insights, events and developments from our Living Labs.
+    </p>
+    <p>Updates from the FRUGALL project will appear here.</p>
+  </div>
+</section>
+
+<section class="light" id="resources">
+  <div class="content">
+    <div class="eyebrow">Knowledge & exchange</div>
+    <h2>Resources</h2>
+    <p class="intro">
+      Publications, tools and materials developed and
+      collected throughout the project.
+    </p>
+    <div class="columns">
+      <div class="card">
+        <h3>Publications</h3>
+        <p>Scientific articles and project publications.</p>
+      </div>
+      <div class="card">
+        <h3>Tools & Materials</h3>
+        <p>Methods, practical resources and learning materials.</p>
+      </div>
+      <div class="card">
+        <h3>Knowledge Exchange</h3>
+        <p>Insights and experiences shared across regions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sage" id="partners">
+  <div class="content">
+    <div class="eyebrow">Working together</div>
+    <h2>Partners</h2>
+    <p class="intro">
+      FRUGALL connects research institutions and regional
+      partners across Europe.
+    </p>
+    <p>
+      More information about the project partners and their
+      contributions will follow here.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <h2 style="color:white;">FRUGALL</h2>
   <p>Fertilizing Rural-Urban Grids through Agroecology Living Labs</p>
-  <p>Website coming soon.</p>
+  <p>European Agroecology Partnership · Horizon Europe</p>
+  <p><a href="#home">Back to top ↑</a></p>
+</footer>
+
 </body>
 </html>
