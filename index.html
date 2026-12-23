@@ -268,11 +268,27 @@ footer a:hover {
     padding: 55px 7%;
   }
 
- .hero-content {
-  width: 100%;
-  max-width: 1100px;
-  margin: auto;
+..hero-content {
   display: block;
+}
+
+.hero-map {
+  margin-top: 35px;
+}
+
+.hero-map img {
+  max-width: 450px;
+}
+
+.hero-text {
+  max-width: 750px;
+}
+
+.hero-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
   .hero-logo {
@@ -308,6 +324,7 @@ footer a:hover {
 
 <!-- HOME / HERO -->
 
+
 <section class="hero" id="home">
 
   <div class="hero-content">
@@ -338,7 +355,11 @@ footer a:hover {
         European regions develop, test and share innovative
         approaches grounded in local contexts and experiences.
       </p>
+    </div>
 
+    <div class="hero-map">
+      <img src="images/Living_Labs_Map.jpeg"
+           alt="Map of the FRUGALL Living Labs">
     </div>
 
   </div>
