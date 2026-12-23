@@ -99,18 +99,20 @@ h2 {
   color: var(--green);
   display: flex;
   align-items: center;
+  padding-left: 2%;
+  padding-right: 2%;
 }
 
 .hero-content {
   width: 100%;
-  max-width: 1100px;
+  max-width: none;
   margin: auto;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
   align-items: center;
-  justify-content: space-between;
-  gap: 50px;
+  gap: 40px;
 }
-
+  
 .hero-text {
   max-width: 750px;
 }
