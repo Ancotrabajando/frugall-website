@@ -78,7 +78,7 @@ nav a:hover {
 /* GENERAL LAYOUT */
 
 section {
-  padding: 85px 10%;
+  padding: 65px 4%;
   scroll-margin-top: 75px;
 }
 
@@ -206,7 +206,8 @@ h2 {
 /* CONTENT */
 
 .content {
-  max-width: 1100px;
+  max-width: 1500px;
+  width: 100%;
   margin: auto;
 }
 
@@ -222,7 +223,14 @@ h2 {
   gap: 30px;
   margin-top: 40px;
 }
+.living-lab-columns {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
 
+.living-lab-columns .card {
+  padding: 20px;
+}
 /* FOOTER */
 
 footer {
@@ -268,7 +276,7 @@ footer a:hover {
     padding: 55px 7%;
   }
 
-..hero-content {
+.hero-content {
   display: block;
 }
 
@@ -280,17 +288,6 @@ footer a:hover {
   max-width: 450px;
 }
 
-.hero-text {
-  max-width: 750px;
-}
-
-.hero-map img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
   .hero-logo {
     width: 100%;
     justify-content: flex-start;
@@ -298,6 +295,20 @@ footer a:hover {
 
   .hero-logo img {
     max-width: 220px;
+  }
+  .living-lab-columns {
+  grid-template-columns: 1fr;
+}
+}
+@media(max-width: 1100px) {
+  .living-lab-columns {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media(max-width: 850px) {
+  .living-lab-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 </style>
@@ -377,7 +388,7 @@ footer a:hover {
       Visit our Living Labs.
     </p>
 
-    <div class="columns">
+    <div class="columns living-lab-columns">
 
       <div class="card">
         <h3>Münsterland, Germany</h3>
